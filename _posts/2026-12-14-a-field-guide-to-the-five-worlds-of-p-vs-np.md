@@ -1,6 +1,6 @@
 ---
 layout: post
-title: "A Field Guide to the Five Worlds"
+title: "A Field Guide to the Five Worlds of P vs. NP"
 date: 2026-12-14
 ---
 

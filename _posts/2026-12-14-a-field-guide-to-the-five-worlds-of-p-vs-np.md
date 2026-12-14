@@ -4,7 +4,9 @@ title: "A Field Guide to the Five Worlds of P vs. NP"
 date: 2026-12-14
 ---
 
-I listened to a podcast yesterday where Tim Roughgarden spent an hour on a paper from 1995. The paper says we live in one of five possible worlds, and nobody knows which one.
+I listened to <a href="https://www.youtube.com/watch?v=VirX62ECp6E">a podcast</a> yesterday where Tim Roughgarden spent an hour on a paper from 1995. The paper says we live in one of five possible worlds, and nobody knows which one.
+
+Roughgarden is a computer scientist and a professor at the Institute for Advanced Study in Princeton, and he runs the research group at the venture firm a16z. Before that he taught at Stanford and Columbia. A lot of people got their first serious pass at algorithms from his Stanford course online or his *Algorithms Illuminated* books.
 
 The paper is Russell Impagliazzo's "A Personal View of Average-Case Complexity." Each world is a different answer to a question you've probably bumped into if you've taken a CS class: are some problems hard for computers no matter how clever the code is? In one world, nothing is hard, and your bank password is worthless. In another, plenty is hard, and we still can't keep a secret. We'd like to be living in the fifth one. Nobody has proven that we are.
 

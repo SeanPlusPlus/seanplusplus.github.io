@@ -4,7 +4,7 @@ title: "A Field Guide to the Five Worlds of P vs. NP"
 date: 2026-12-14
 ---
 
-In 1995, a computer scientist named Russell Impagliazzo published a paper proposing that we live in one of five possible worlds, and in the thirty-one years since no one has been able to say which.
+Back in 1995, a computer scientist named Russell Impagliazzo wrote a paper that says we're living in one of five possible worlds. It's been more than thirty years, and nobody can tell you which one.
 
 I found out about it yesterday, from <a href="https://www.youtube.com/watch?v=VirX62ECp6E">a podcast</a> where Tim Roughgarden spent an hour walking through it. Roughgarden is a professor at the Institute for Advanced Study in Princeton, and he runs the research group at the venture firm a16z. Before that he taught at Stanford and Columbia. A lot of people got their first serious pass at algorithms from his Stanford course online or his *Algorithms Illuminated* books.
 

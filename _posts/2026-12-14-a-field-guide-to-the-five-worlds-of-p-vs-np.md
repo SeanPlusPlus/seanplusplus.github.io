@@ -4,13 +4,13 @@ title: "A Field Guide to the Five Worlds of P vs. NP"
 date: 2026-12-14
 ---
 
-Back in 1995, a computer scientist named Russell Impagliazzo wrote a paper that says we're living in one of five possible worlds. It's been more than thirty years, and nobody can tell you which one.
+Every password you've ever typed is guarded by a math problem that nobody has proven is hard. So why hasn't anyone cracked it, and what happens to the internet if someone does?
 
-I found out about it yesterday, from <a href="https://www.youtube.com/watch?v=VirX62ECp6E">a podcast</a> where Tim Roughgarden spent an hour walking through it. Roughgarden is a professor at the Institute for Advanced Study in Princeton, and he runs the research group at the venture firm a16z. Before that he taught at Stanford and Columbia. A lot of people got their first serious pass at algorithms from his Stanford course online or his *Algorithms Illuminated* books.
+In 1995, a computer scientist named Russell Impagliazzo laid out the possible answers. There are five, and he described each one as a world we might be living in. They differ on a question you've probably bumped into if you've taken a CS class: are some problems hard for computers no matter how clever the code is? In one world, nothing is hard, and your bank password is worthless. In another, plenty is hard, and we still can't keep a secret. We'd like to be living in the fifth one. More than thirty years later, nobody has proven that we are.
 
-The paper is called "A Personal View of Average-Case Complexity." Each world is a different answer to a question you've probably bumped into if you've taken a CS class: are some problems hard for computers no matter how clever the code is? In one world, nothing is hard, and your bank password is worthless. In another, plenty is hard, and we still can't keep a secret. We'd like to be living in the fifth one. Nobody has proven that we are.
+I ran into all this on <a href="https://www.youtube.com/watch?v=VirX62ECp6E">a podcast</a>, where Tim Roughgarden spent an hour walking through Impagliazzo's paper. Roughgarden is a professor at the Institute for Advanced Study in Princeton, and he runs the research group at the venture firm a16z. Before that he taught at Stanford and Columbia. A lot of people got their first serious pass at algorithms from his Stanford course online or his *Algorithms Illuminated* books.
 
-I went looking for an illustrated version of this, something with drawings and maps, pitched at a high schooler in AP Computer Science who likes puzzles. I couldn't find one. The paper is written for researchers, and the good journalism assumes you already know what NP means. So this post is my attempt. If you've written a `for` loop and you've noticed the padlock in your browser's address bar, you have enough to follow along.
+The paper is called "A Personal View of Average-Case Complexity." I went looking for an illustrated version of it, something with drawings and maps, pitched at a high schooler in AP Computer Science who likes puzzles. I couldn't find one. The paper is written for researchers, and the good journalism assumes you already know what NP means. So this post is my attempt. If you've written a `for` loop and you've noticed the padlock in your browser's address bar, you have enough to follow along.
 
 <!-- HERO: hand-drawn map of five islands in a row, left to right, under one sky. A small boat between the third and fourth. -->
 
